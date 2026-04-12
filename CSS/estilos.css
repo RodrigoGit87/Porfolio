@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: #000000;
+}
+
+.padre-portada {
+    position: relative;
+    /*necesario para los elementos hijos q vayan dentro*/
+    display: inline-block;
+    margin-top: 15px;
+    width: 100vw;
+    height: auto;
+    max-width: 99%;
+
+}
+
+.padre-portada img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.contenido-portada {
+    display: flex;
+    flex-direction: column; 
+    position: absolute;
+    top: 15%; 
+    left: 10%;
+    width: 80%;
+    gap: 20px;
+}
+.hijo-bienvenida {
+    font-family: "Manrope", sans-serif;
+    position: relative;
+    top: auto;
+    left: auto;
+    color: #28a745;
+    font-weight: 600;
+    font-size: 24px;
+}
+
+
+.hijo-bienvenida h4 {
+    font-family: "Manrope", sans-serif;
+    font-style: normal;
+    font-optical-sizing: auto;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 160%;
+    margin-bottom: 20px;
+    color: rgb(205, 205, 205);
+}
+
+
+.boton-portfolio {
+    position: relative;
+    top: auto;
+    left: auto;
+}
+
+#rectangulo-verde {
+    width:fit-content;
+    min-width: 150px;
+    background-color: #28a745;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px 25px 25px 5px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    
+}
+
+#rectangulo-verde:hover{
+    transform: scale(1.2);
+}
