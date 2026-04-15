@@ -15,7 +15,7 @@ body {
     position: relative;
     /*necesario para los elementos hijos q vayan dentro*/
     display: inline-block;
-    margin-top: 15px;
+    margin-top: 10px;
     width: 100vw;
     height: auto;
     max-width: 99%;
@@ -61,7 +61,7 @@ body {
 }
 
 
-.boton-portfolio {
+.container-rrss {
     position: relative;
     top: auto;
     left: auto;
@@ -79,11 +79,24 @@ body {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     transition: all 0.4s ease;
     
+    /* Alineación horizontal de iconos */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
 }
 
-#rectangulo-verde:hover{
-    transform: scale(1.2);
+.icon-rrss img {
+    height: 60px;
+    width: auto;
+    display: block;
+    transition: transform 0.3s ease;
 }
+
+.icon-rrss:hover img {
+    transform: translateY(-4px);
+}
+
 
 .contenedor-badges{
     display: flex;
